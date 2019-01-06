@@ -1,9 +1,9 @@
 # Welcome to the My Weather Gadget wiki!
 
-this is simple project to monitoring temperateur and humidity using cheap component DHT11 or DHT22 and ESP8266 to share data via Wi-Fi
+this is simple project to monitoring temperatere and humidity using cheap component DHT11 or DHT22 and ESP8266 to share data Over Netowrk
 
 # hardware Setup
-if you have module DHT11 chec if it has resistor build in
+if you have module DHT11 check if it has resistor build in
 
 ## Wire
 
@@ -18,7 +18,7 @@ visite : https://easyeda.com/benabadji.mohammed.salim/My-Weather-Gadget
 
 # Software Setup
 you need Qt you can download it from official site
-and then downlaod code source and build for any platform you are using 
+and then downlaod source code and build it for any platform you are using 
 
 [App Source Code](https://github.com/salim97/My-Weather-Gadget/tree/master/QT_Application/Src)
 
